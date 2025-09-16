@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <h2>Javascrip Validation</h2>
+    <p>Masukan Nilai antara 1 sampai 10:</p>
+    <input id="num">
+    <button type="button" onclick="myFunction()">Submit</button>
+    <p id="demo"></p>
+    <script>
+        function myFunction() {
+            let x = document.getElementById("num").value;
+            let text;
+            if (isNaN(x) || x < 1 || x > 10) {
+                text = "input not valid";
+            } else {
+                text = "input OK";
+            }
+            document.getElementById("demo").innerHTML = text;
+        }
+    </script>
+</body>
+</html>
